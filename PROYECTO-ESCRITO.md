@@ -5,6 +5,8 @@
 > * Si bien la API de REST debe cumplir todos estos parámetros, resulta más fácil de usar que un protocolo definido previamente, como SOAP (protocolo simple de acceso a objetos), el cual tiene requisitos específicos, como la mensajería XML y la seguridad y el cumplimiento de las operaciones integrados, que lo hacen más lento y pesado. 
 
 > * Por el contrario, REST es un conjunto de pautas que pueden implementarse según sea necesario. Por esta razón, las API de REST son más rápidas y ligeras, cuentan con mayor capacidad de ajuste y, por ende, resultan ideales para el Internet de las cosas (IoT) y el desarrollo de aplicaciones para dispositivos móviles.
+
+![RESTAPI](https://miro.medium.com/max/720/1*PSdLxlm4wUg-egiQAHJZRg.png)
 ***
 
 * **POO - Programación Orientada a Objetos:** La Programación Orientada a Objetos (POO) es un paradigma de programación, es decir, un modelo o un estilo de programación que nos da unas guías sobre cómo trabajar con él. Se basa en el concepto de clases y objetos. Este tipo de programación se utiliza para estructurar un programa de software en piezas simples y reutilizables de planos de código (clases) para crear instancias individuales de objetos. 
@@ -36,7 +38,7 @@
 > * Autentificación basada en clave API.
 > * OAuth 2.0 (Autorización abierta).
 
-![Flujo JWT](https://mediaweb.nubentos.com/wp-content/uploads/2019/07/001_Client_API.png)
+![Flujo JWT](http://errequeerre.es/wp-content/uploads/2018/05/Token_JWT.png)
 ***
 
 * **Describe los métodos de petición HTTP y para qué se utilizan en una REST API:** HTTP define un conjunto de métodos de petición para indicar la acción que se desea realizar para un recurso determinado. Aunque estos también pueden ser sustantivos, estos métodos de solicitud a veces son llamados HTTP verbs.
