@@ -6,7 +6,7 @@
 
 > * Por el contrario, REST es un conjunto de pautas que pueden implementarse según sea necesario. Por esta razón, las API de REST son más rápidas y ligeras, cuentan con mayor capacidad de ajuste y, por ende, resultan ideales para el Internet de las cosas (IoT) y el desarrollo de aplicaciones para dispositivos móviles.
 
-![RESTAPI](https://miro.medium.com/max/720/1*PSdLxlm4wUg-egiQAHJZRg.png)
+> ![RESTAPI](https://miro.medium.com/max/720/1*PSdLxlm4wUg-egiQAHJZRg.png)
 ***
 
 * **POO - Programación Orientada a Objetos:** La Programación Orientada a Objetos (POO) es un paradigma de programación, es decir, un modelo o un estilo de programación que nos da unas guías sobre cómo trabajar con él. Se basa en el concepto de clases y objetos. Este tipo de programación se utiliza para estructurar un programa de software en piezas simples y reutilizables de planos de código (clases) para crear instancias individuales de objetos. 
@@ -38,7 +38,7 @@
 > * Autentificación basada en clave API.
 > * OAuth 2.0 (Autorización abierta).
 
-![Flujo JWT](http://errequeerre.es/wp-content/uploads/2018/05/Token_JWT.png)
+> ![Flujo JWT](http://errequeerre.es/wp-content/uploads/2018/05/Token_JWT.png)
 ***
 
 * **Describe los métodos de petición HTTP y para qué se utilizan en una REST API:** HTTP define un conjunto de métodos de petición para indicar la acción que se desea realizar para un recurso determinado. Aunque estos también pueden ser sustantivos, estos métodos de solicitud a veces son llamados HTTP verbs.
@@ -48,7 +48,7 @@
 >  * **PUT:** El modo PUT reemplaza todas las representaciones actuales del recurso de destino con la carga útil de la petición.
 >  * **DELETE:** El método DELETE borra un recurso en específico.
 
-![PeticiónHTTP](https://yosoy.dev/wp-content/uploads/2017/12/HTTP.jpg)
+> ![PeticiónHTTP](https://yosoy.dev/wp-content/uploads/2017/12/HTTP.jpg)
 ***
 
 * **Describe los códigos de estado de respuesta HTTP:** Los códigos de estado de respuesta HTTP indican si se ha completado satisfactoriamente una solicitud HTTP específica. Las respuestas se agrupan en cinco clases:
@@ -77,7 +77,7 @@
 > > * **501 Not Implemented:** El método solicitado no está soportado por el servidor y no puede ser manejado. Los únicos métodos que los servidores requieren soporte (y por lo tanto no deben retornar este código) son GET y HEAD.
 > > * **502 Bad Gateway:** Esta respuesta de error significa que el servidor, mientras trabaja como una puerta de enlace para obtener una respuesta necesaria para manejar la petición, obtuvo una respuesta inválida.
 
-![PeticionesHTTP](http://www.puntogeek.com/wp-content/uploads/2013/11/Screenshot_87.png)
+> > ![PeticionesHTTP](http://www.puntogeek.com/wp-content/uploads/2013/11/Screenshot_87.png)
 ***
 
 * **¿Qué es el CORS?:** Cuando se abre una página web, cargar datos de servidores ajenos está, en teoría, estrictamente prohibido. Sin embargo, puede haber excepciones: si los administradores de ambas webs han acordado trabajar juntos, no hay por qué evitar el intercambio. En estos casos, el llamado cross-origin resource sharing (CORS) regula la colaboración.
@@ -85,4 +85,4 @@
 > **¿Cómo funciona el CORS?** 
 > > La same-origin policy (SOP o política de seguridad del mismo origen) prohíbe que se carguen datos de servidores ajenos al acceder a una página web. Todos los datos deben provenir de la misma fuente, es decir, corresponder al mismo servidor. Se trata de una medida de seguridad, ya que JavaScript y CSS podrían cargar, sin que el usuario lo supiese, contenido de otros servidores (y, con este, también contenido malicioso). Tales intentos son denominados “cross-origin requests”.
 
-![CORS](https://www.ionos.mx/digitalguide/fileadmin/DigitalGuide/Schaubilder/cross-origin-resource-sharing-ablauf.png) 
+> ![CORS](https://www.ionos.mx/digitalguide/fileadmin/DigitalGuide/Schaubilder/cross-origin-resource-sharing-ablauf.png) 
