@@ -48,7 +48,7 @@
 >  * **PUT:** El modo PUT reemplaza todas las representaciones actuales del recurso de destino con la carga útil de la petición.
 >  * **DELETE:** El método DELETE borra un recurso en específico.
 
-> ![PeticiónHTTP](https://yosoy.dev/wp-content/uploads/2017/12/HTTP.jpg)
+> ![PeticiónHTTP](https://image.slidesharecdn.com/presentacionhttp-https-dns-140922001131-phpapp02/95/presentacion-httphttpsdns-6-638.jpg?cb=1411345623)
 ***
 
 * **Describe los códigos de estado de respuesta HTTP:** Los códigos de estado de respuesta HTTP indican si se ha completado satisfactoriamente una solicitud HTTP específica. Las respuestas se agrupan en cinco clases:
