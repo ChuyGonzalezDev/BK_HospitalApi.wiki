@@ -56,8 +56,8 @@
 > > * **101 Switching Protocol:** Este código se envía en respuesta a un encabezado de solicitud Upgrade (en-US) por el cliente e indica que el servidor acepta el cambio de protocolo propuesto por el agente de usuario.
 
 > * Respuestas satisfactorias (200–299).
-> > * **100 Continue:** Esta respuesta provisional indica que todo hasta ahora está bien y que el cliente debe continuar con la solicitud o ignorarla si ya está terminada.
-> > * **101 Switching Protocol:** Este código se envía en respuesta a un encabezado de solicitud Upgrade (en-US) por el cliente e indica que el servidor acepta el cambio de protocolo propuesto por el agente de usuario.
+> > * **200 OK:** La solicitud ha tenido éxito. El significado de un éxito varía dependiendo del método HTTP:
+> > * **201 Created:** La solicitud ha tenido éxito y se ha creado un nuevo recurso como resultado de ello. Ésta es típicamente la respuesta enviada después de una petición PUT.
 
 > * Redirecciones (300–399).
 > * Errores de los clientes (400–499).
