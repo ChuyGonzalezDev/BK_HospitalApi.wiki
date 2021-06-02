@@ -29,7 +29,20 @@
 > **Autentificación (authentication):** La autentificación es el proceso o acción de verificar la identidad de un usuario o proceso.
 > **Autorización (authorization):** La autorización es una función que especifica los privilegios de acceso del usuario a los recursos de tu servicio.
 
-![Flujo JWT](https://desarrolloxp-my.sharepoint.com/personal/jmgonzalez_desarrolloxp_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjmgonzalez%5Fdesarrolloxp%5Fcom%2FDocuments%2FUnivo%2FDiplomado%2FModulo2%2FProyecto%5FFinal%2Fflujo%5FJWT%2Epng&parent=%2Fpersonal%2Fjmgonzalez%5Fdesarrolloxp%5Fcom%2FDocuments%2FUnivo%2FDiplomado%2FModulo2%2FProyecto%5FFinal&originalPath=aHR0cHM6Ly9kZXNhcnJvbGxveHAtbXkuc2hhcmVwb2ludC5jb20vOmk6L3Avam1nb256YWxlei9FV09Bai04NjJMdFBtUzlZcVU4VTd6RUJrRmg1Uzc0eVhPaTV3OVcxaDg1TGhRP3J0aW1lPXR2ZDRxZmtsMlVn)
+* **Los 4 métodos principales de autentificación API REST son:**
 
+> * Autentificación básica.
+> * Autentificación basada en token.
+> * Autentificación basada en clave API.
+> * OAuth 2.0 (Autorización abierta).
 
+![Flujo JWT](https://mediaweb.nubentos.com/wp-content/uploads/2019/07/001_Client_API.png)
+***
+
+* **Describe métodos de autenticación para una REST API:** Es muy importante entender la diferencia entre autentificación y autorización. Empecemos definiendo los términos:
+
+> **Autentificación (authentication):** La autentificación es el proceso o acción de verificar la identidad de un usuario o proceso.
+> **Autorización (authorization):** La autorización es una función que especifica los privilegios de acceso del usuario a los recursos de tu servicio.
+
+![Flujo JWT](https://mediaweb.nubentos.com/wp-content/uploads/2019/07/001_Client_API.png)
 ***
