@@ -46,5 +46,21 @@
 >  * **PUT:** El modo PUT reemplaza todas las representaciones actuales del recurso de destino con la carga útil de la petición.
 >  * **DELETE:** El método DELETE borra un recurso en específico.
 
-![petición HTTP](https://yosoy.dev/wp-content/uploads/2017/12/HTTP.jpg)
+![PeticiónHTTP](https://yosoy.dev/wp-content/uploads/2017/12/HTTP.jpg)
 ***
+
+* **Describe los códigos de estado de respuesta HTTP:** Los códigos de estado de respuesta HTTP indican si se ha completado satisfactoriamente una solicitud HTTP específica. Las respuestas se agrupan en cinco clases:
+
+> * **Respuestas informativas (100–199):**
+> > * **100 Continue:** Esta respuesta provisional indica que todo hasta ahora está bien y que el cliente debe continuar con la solicitud o ignorarla si ya está terminada.
+> > * **101 Switching Protocol:** Este código se envía en respuesta a un encabezado de solicitud Upgrade (en-US) por el cliente e indica que el servidor acepta el cambio de protocolo propuesto por el agente de usuario.
+
+> * Respuestas satisfactorias (200–299).
+> > * **100 Continue:** Esta respuesta provisional indica que todo hasta ahora está bien y que el cliente debe continuar con la solicitud o ignorarla si ya está terminada.
+> > * **101 Switching Protocol:** Este código se envía en respuesta a un encabezado de solicitud Upgrade (en-US) por el cliente e indica que el servidor acepta el cambio de protocolo propuesto por el agente de usuario.
+
+> * Redirecciones (300–399).
+> * Errores de los clientes (400–499).
+> * y errores de los servidores (500–599).
+
+ 
