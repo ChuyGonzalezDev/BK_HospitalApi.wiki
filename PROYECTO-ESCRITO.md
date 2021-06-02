@@ -29,5 +29,7 @@
 > **Autentificación (authentication):** La autentificación es el proceso o acción de verificar la identidad de un usuario o proceso.
 > **Autorización (authorization):** La autorización es una función que especifica los privilegios de acceso del usuario a los recursos de tu servicio.
 
+![Flujo JWT](file:///Users/chuygonzalez/Documents/OneDrive_JM/OneDrive%20-%20Desarrollo%20XP/OneDrive%20-%20KARAK%20FUSION%20S.A.%20DE%20C.V/Univo/Diplomado/Modulo2/Proyecto_Final/flujo_JWT.png)
+
 
 ***
