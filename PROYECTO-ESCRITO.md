@@ -60,7 +60,27 @@
 > > * **201 Created:** La solicitud ha tenido éxito y se ha creado un nuevo recurso como resultado de ello. Ésta es típicamente la respuesta enviada después de una petición PUT.
 
 > * Redirecciones (300–399).
-> * Errores de los clientes (400–499).
-> * y errores de los servidores (500–599).
+> > * **300 Multiple Choice:** Esta solicitud tiene más de una posible respuesta. User-Agent o el usuario debe escoger uno de ellos. No hay forma estandarizada de seleccionar una de las respuestas.
+> > * **301 Moved Permanently:** Este código de respuesta significa que la URI  del recurso solicitado ha sido cambiado. Probablemente una nueva URI sea devuelta en la respuesta.
 
- 
+> * Errores de los clientes (400–499).
+> > * **400 Bad Request:** Esta respuesta significa que el servidor no pudo interpretar la solicitud dada una sintaxis inválida.
+> > * **401 Unauthorized:** Es necesario autenticar para obtener la respuesta solicitada. Esta es similar a 403, pero en este caso, la autenticación es posible.
+> > * **403 Forbidden:** El cliente no posee los permisos necesarios para cierto contenido, por lo que el servidor está rechazando otorgar una respuesta apropiada.
+> > * **404 Not Found:** El servidor no pudo encontrar el contenido solicitado. Este código de respuesta es uno de los más famosos dada su alta ocurrencia en la web.
+> > * **409 Conflict:** Esta respuesta puede ser enviada cuando una petición tiene conflicto con el estado actual del servidor.
+
+> * y errores de los servidores (500–599).
+> > * **500 Internal Server Error:** El servidor ha encontrado una situación que no sabe cómo manejarla.
+> > * **501 Not Implemented:** El método solicitado no está soportado por el servidor y no puede ser manejado. Los únicos métodos que los servidores requieren soporte (y por lo tanto no deben retornar este código) son GET y HEAD.
+> > * **502 Bad Gateway:** Esta respuesta de error significa que el servidor, mientras trabaja como una puerta de enlace para obtener una respuesta necesaria para manejar la petición, obtuvo una respuesta inválida.
+
+![PeticionesHTTP](https://yosoy.dev/wp-content/uploads/2017/12/HTTP.jpg)
+***
+
+* **¿Qué es el CORS?:** Cuando se abre una página web, cargar datos de servidores ajenos está, en teoría, estrictamente prohibido. Sin embargo, puede haber excepciones: si los administradores de ambas webs han acordado trabajar juntos, no hay por qué evitar el intercambio. En estos casos, el llamado cross-origin resource sharing (CORS) regula la colaboración.
+
+> **¿Cómo funciona el CORS?** 
+> > La same-origin policy (SOP o política de seguridad del mismo origen) prohíbe que se carguen datos de servidores ajenos al acceder a una página web. Todos los datos deben provenir de la misma fuente, es decir, corresponder al mismo servidor. Se trata de una medida de seguridad, ya que JavaScript y CSS podrían cargar, sin que el usuario lo supiese, contenido de otros servidores (y, con este, también contenido malicioso). Tales intentos son denominados “cross-origin requests”.
+
+![CORS](https://www.ionos.mx/digitalguide/fileadmin/DigitalGuide/Schaubilder/cross-origin-resource-sharing-ablauf.png) 
