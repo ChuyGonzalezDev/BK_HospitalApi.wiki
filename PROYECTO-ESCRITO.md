@@ -75,7 +75,7 @@
 > > * **501 Not Implemented:** El método solicitado no está soportado por el servidor y no puede ser manejado. Los únicos métodos que los servidores requieren soporte (y por lo tanto no deben retornar este código) son GET y HEAD.
 > > * **502 Bad Gateway:** Esta respuesta de error significa que el servidor, mientras trabaja como una puerta de enlace para obtener una respuesta necesaria para manejar la petición, obtuvo una respuesta inválida.
 
-![PeticionesHTTP](https://yosoy.dev/wp-content/uploads/2017/12/HTTP.jpg)
+![PeticionesHTTP](http://www.puntogeek.com/wp-content/uploads/2013/11/Screenshot_87.png)
 ***
 
 * **¿Qué es el CORS?:** Cuando se abre una página web, cargar datos de servidores ajenos está, en teoría, estrictamente prohibido. Sin embargo, puede haber excepciones: si los administradores de ambas webs han acordado trabajar juntos, no hay por qué evitar el intercambio. En estos casos, el llamado cross-origin resource sharing (CORS) regula la colaboración.
