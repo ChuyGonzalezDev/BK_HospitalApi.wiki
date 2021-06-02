@@ -2,9 +2,9 @@
 
 * **¿Cuál es el propósito de una REST API?:** Cuando se envía una solicitud del cliente a través de una API de REST, esta transfiere una representación del estado del recurso requerido a quien lo haya solicitado o al extremo. La información, o representación, se entrega por medio de HTTP en uno de estos formatos: JSON (JavaScript Object Notation), HTML, XLT, Python, PHP o texto sin formato. JSON es el lenguaje de programación más popular, ya que tanto las máquinas como las personas lo pueden comprender y no depende de ningún lenguaje, a pesar de que su nombre indique lo contrario. 
 
-> Si bien la API de REST debe cumplir todos estos parámetros, resulta más fácil de usar que un protocolo definido previamente, como SOAP (protocolo simple de acceso a objetos), el cual tiene requisitos específicos, como la mensajería XML y la seguridad y el cumplimiento de las operaciones integrados, que lo hacen más lento y pesado. 
+> * Si bien la API de REST debe cumplir todos estos parámetros, resulta más fácil de usar que un protocolo definido previamente, como SOAP (protocolo simple de acceso a objetos), el cual tiene requisitos específicos, como la mensajería XML y la seguridad y el cumplimiento de las operaciones integrados, que lo hacen más lento y pesado. 
 
-> Por el contrario, REST es un conjunto de pautas que pueden implementarse según sea necesario. Por esta razón, las API de REST son más rápidas y ligeras, cuentan con mayor capacidad de ajuste y, por ende, resultan ideales para el Internet de las cosas (IoT) y el desarrollo de aplicaciones para dispositivos móviles.
+> * Por el contrario, REST es un conjunto de pautas que pueden implementarse según sea necesario. Por esta razón, las API de REST son más rápidas y ligeras, cuentan con mayor capacidad de ajuste y, por ende, resultan ideales para el Internet de las cosas (IoT) y el desarrollo de aplicaciones para dispositivos móviles.
 ***
 
 * **POO - Programación Orientada a Objetos:** La Programación Orientada a Objetos (POO) es un paradigma de programación, es decir, un modelo o un estilo de programación que nos da unas guías sobre cómo trabajar con él. Se basa en el concepto de clases y objetos. Este tipo de programación se utiliza para estructurar un programa de software en piezas simples y reutilizables de planos de código (clases) para crear instancias individuales de objetos. 
@@ -39,10 +39,12 @@
 ![Flujo JWT](https://mediaweb.nubentos.com/wp-content/uploads/2019/07/001_Client_API.png)
 ***
 
-* **Describe métodos de autenticación para una REST API:** Es muy importante entender la diferencia entre autentificación y autorización. Empecemos definiendo los términos:
+* **Describe los métodos de petición HTTP y para qué se utilizan en una REST API:** HTTP define un conjunto de métodos de petición para indicar la acción que se desea realizar para un recurso determinado. Aunque estos también pueden ser sustantivos, estos métodos de solicitud a veces son llamados HTTP verbs.
 
-> **Autentificación (authentication):** La autentificación es el proceso o acción de verificar la identidad de un usuario o proceso.
-> **Autorización (authorization):** La autorización es una función que especifica los privilegios de acceso del usuario a los recursos de tu servicio.
+>  * **GET:** El método GET  solicita una representación de un recurso específico. Las peticiones que usan el método GET sólo deben recuperar datos.
+>  * **POST:** El método POST se utiliza para enviar una entidad a un recurso en específico, causando a menudo un cambio en el estado o efectos secundarios en el servidor.
+>  * **PUT:** El modo PUT reemplaza todas las representaciones actuales del recurso de destino con la carga útil de la petición.
+>  * **DELETE:** El método DELETE borra un recurso en específico.
 
-![Flujo JWT](https://mediaweb.nubentos.com/wp-content/uploads/2019/07/001_Client_API.png)
+![petición HTTP](https://yosoy.dev/wp-content/uploads/2017/12/HTTP.jpg)
 ***
